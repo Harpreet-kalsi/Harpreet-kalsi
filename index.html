@@ -1,1 +1,302 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Harpreet Kaur – WordPress, Shopify &amp; Webflow Developer</title>
+<meta name="description" content="Websites by Harpreet Kaur: WordPress, Shopify and Webflow projects.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=DM+Sans:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#e8eee9; --paper:#fbfcfa; --ink:#16293b; --muted:#53657a; --line:#c9d4cc; --accent:#2f7d4f;
+  --display:"Bricolage Grotesque","Trebuchet MS",sans-serif; --body:"DM Sans",system-ui,sans-serif;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){--bg:#101c26;--paper:#192a38;--ink:#e8eef2;--muted:#9fb0bf;--line:#2b4152;--accent:#6fcf97}
+}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:var(--body);line-height:1.6;font-size:17px}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+
+/* hero */
+header{padding:72px 0 40px}
+.strip{display:flex;height:14px;border-radius:7px;overflow:hidden;margin-bottom:48px}
+.strip i{flex:1}
+h1{font-family:var(--display);font-weight:800;font-size:clamp(2.6rem,7vw,5.4rem);line-height:1;letter-spacing:-.03em;max-width:12ch}
+.lede{margin-top:24px;max-width:52ch;color:var(--muted);font-size:1.15rem}
+.cta{display:flex;gap:12px;margin-top:32px;flex-wrap:wrap}
+.btn{display:inline-block;padding:12px 22px;border-radius:999px;font-weight:500;text-decoration:none;border:2px solid var(--ink)}
+.btn.main{background:var(--ink);color:var(--bg)}
+.btn:hover{background:var(--accent);border-color:var(--accent);color:#fff}
+
+/* filters */
+.bar{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:24px 0 28px}
+.bar h2{font-family:var(--display);font-size:1.6rem;margin-right:auto}
+.chip{font:inherit;font-size:.95rem;padding:7px 16px;border-radius:999px;border:1.5px solid var(--line);background:transparent;color:var(--ink);cursor:pointer}
+.chip[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+
+/* swatches */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:28px;padding-bottom:72px}
+.swatch{background:var(--paper);border-radius:6px 6px 14px 14px;overflow:hidden;text-decoration:none;display:flex;flex-direction:column;
+  box-shadow:0 1px 0 var(--line),0 10px 24px -14px rgba(22,41,59,.45);transform-origin:50% 0;transition:transform .35s cubic-bezier(.2,.9,.3,1.2)}
+.swatch:hover,.swatch:focus-visible{transform:rotate(-2.5deg) translateY(4px)}
+.color{height:190px;position:relative;display:flex;align-items:flex-end;padding:14px}
+.color img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top;background:rgba(255,255,255,.15)}
+.color::before{content:"";z-index:2;position:absolute;top:12px;left:50%;width:14px;height:14px;margin-left:-7px;border-radius:50%;background:var(--bg);box-shadow:inset 0 1px 2px rgba(0,0,0,.35)}
+.tag{position:relative;z-index:2;font-size:.8rem;font-weight:500;padding:3px 10px;border-radius:999px;background:rgba(255,255,255,.88);color:#16293b}
+.label{padding:16px 18px 20px;display:flex;flex-direction:column;gap:6px;flex:1}
+.label h3{font-family:var(--display);font-size:1.3rem;line-height:1.2}
+.label p{color:var(--muted);font-size:.95rem}
+.hex{margin-top:auto;padding-top:10px;font-size:.85rem;color:var(--muted);display:flex;justify-content:space-between;border-top:1px dashed var(--line)}
+.hidden{display:none}
+
+/* about + contact */
+.about{background:var(--ink);color:var(--bg);padding:64px 0}
+.about .wrap{display:grid;grid-template-columns:1.2fr 1fr;gap:48px}
+.about h2{font-family:var(--display);font-size:2rem;line-height:1.15}
+.about p{max-width:56ch;opacity:.88}
+.skills{display:flex;flex-wrap:wrap;gap:8px;align-content:flex-start;list-style:none;padding:0}
+.skills li{border:1.5px solid rgba(255,255,255,.35);border-radius:999px;padding:6px 14px;font-size:.95rem}
+footer{padding:28px 0;color:var(--muted);font-size:.9rem}
+@media (max-width:720px){.about .wrap{grid-template-columns:1fr}header{padding-top:40px}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <div class="strip" aria-hidden="true"><i style="background:#e8590c"></i><i style="background:#7048e8"></i><i style="background:#37b24d"></i><i style="background:#f59f00"></i><i style="background:#1c7ed6"></i><i style="background:#d6336c"></i><i style="background:#3d85c6"></i><i style="background:#8e6bbf"></i><i style="background:#d6537a"></i><i style="background:#2f7d4f"></i><i style="background:#e07a5f"></i><i style="background:#16a3a3"></i><i style="background:#b5651d"></i><i style="background:#5b6ee1"></i><i style="background:#6aa84f"></i><i style="background:#f2b134"></i><i style="background:#c0504d"></i><i style="background:#0ca678"></i><i style="background:#e67700"></i></div>
+    <h1>Websites that work as hard as you do.</h1>
+    <p class="lede">I'm Harpreet Kaur, a WordPress and Shopify developer who also builds in Webflow. Here are some of my best sites. Pick a swatch to open the site.</p>
+    <div class="cta">
+      <a class="btn main" href="#work">See my work</a>
+      <a class="btn" href="mailto:harpreetkaurdhanjal91@gmail.com">Email me</a>
+    </div>
+  </div>
+</header>
+
+<main class="wrap" id="work">
+  <div class="bar" role="group" aria-label="Filter projects">
+    <h2>Projects</h2>
+    <button class="chip" data-f="all" aria-pressed="true">All</button>
+    <button class="chip" data-f="WordPress" aria-pressed="false">WordPress</button>
+    <button class="chip" data-f="Shopify" aria-pressed="false">Shopify</button>
+    <button class="chip" data-f="Webflow" aria-pressed="false">Webflow</button>
+  </div>
+  <div class="grid" id="grid">
+  <a class="swatch" data-type="Shopify" href="https://pilottools.in/" target="_blank" rel="noopener">
+    <div class="color" style="background:#e8590c">
+      <img src="https://cdn.shopify.com/s/files/1/0571/4136/2871/files/WhatsApp_Image_2026-11-27_at_9.55.50_PM.jpg?v=1795796768" alt="Pilot Tools website screenshot">
+      <span class="tag">Shopify</span>
+    </div>
+    <div class="label">
+      <h3>Pilot Tools</h3>
+      <p>Shopify online store.</p>
+      <div class="hex"><span>pilottools.in</span><span>Visit</span></div>
+    </div>
+  </a>
+  <a class="swatch" data-type="Shopify" href="https://c-monsta.com/" target="_blank" rel="noopener">
+    <div class="color" style="background:#7048e8">
+      <img src="https://cdn.shopify.com/s/files/1/0571/4136/2871/files/WhatsApp_Image_2026-11-27_at_10.05.57_PM.jpg?v=1795797375" alt="C-Monsta website screenshot">
+      <span class="tag">Shopify</span>
+    </div>
+    <div class="label">
+      <h3>C-Monsta</h3>
+      <p>Shopify online store.</p>
+      <div class="hex"><span>c-monsta.com</span><span>Visit</span></div>
+    </div>
+  </a>
+  <a class="swatch" data-type="Shopify" href="https://tevaplanter.com/" target="_blank" rel="noopener">
+    <div class="color" style="background:#37b24d">
+      <img src="https://cdn.shopify.com/s/files/1/0571/4136/2871/files/WhatsApp_Image_2026-11-27_at_10.08.33_PM.jpg?v=1795797530" alt="Teva Planter website screenshot">
+      <span class="tag">Shopify</span>
+    </div>
+    <div class="label">
+      <h3>Teva Planter</h3>
+      <p>Shopify online store.</p>
+      <div class="hex"><span>tevaplanter.com</span><span>Visit</span></div>
+    </div>
+  </a>
+  <a class="swatch" data-type="Shopify" href="https://sabrremedies.com/" target="_blank" rel="noopener">
+    <div class="color" style="background:#1c7ed6">
+      <img src="https://cdn.shopify.com/s/files/1/0571/4136/2871/files/WhatsApp_Image_2026-11-27_at_10.11.12_PM.jpg?v=1795797705" alt="Sabr Remedies website screenshot">
+      <span class="tag">Shopify</span>
+    </div>
+    <div class="label">
+      <h3>Sabr Remedies</h3>
+      <p>Shopify online store.</p>
+      <div class="hex"><span>sabrremedies.com</span><span>Visit</span></div>
+    </div>
+  </a>
+  <a class="swatch" data-type="WordPress" href="https://bridgethegapdental.com/" target="_blank" rel="noopener">
+    <div class="color" style="background:#3d85c6">
+      <img src="https://cdn.shopify.com/s/files/1/0571/4136/2871/files/WhatsApp_Image_2026-11-27_at_10.13.40_PM.jpg?v=1795797844" alt="Bridge the Gap Dental website screenshot">
+      <span class="tag">WordPress</span>
+    </div>
+    <div class="label">
+      <h3>Bridge the Gap Dental</h3>
+      <p>Dental practice website.</p>
+      <div class="hex"><span>bridgethegapdental.com</span><span>Visit</span></div>
+    </div>
+  </a>
+  <a class="swatch" data-type="WordPress" href="https://mvmedleyof4.com/" target="_blank" rel="noopener">
+    <div class="color" style="background:#8e6bbf">
+      <img src="https://cdn.shopify.com/s/files/1/0571/4136/2871/files/WhatsApp_Image_2026-11-27_at_10.16.57_PM.jpg?v=1795798045" alt="MV Medley of 4 website screenshot">
+      <span class="tag">WordPress</span>
+    </div>
+    <div class="label">
+      <h3>MV Medley of 4</h3>
+      <p>WordPress website.</p>
+      <div class="hex"><span>mvmedleyof4.com</span><span>Visit</span></div>
+    </div>
+  </a>
+  <a class="swatch" data-type="WordPress" href="https://elitemedicalspa.com/" target="_blank" rel="noopener">
+    <div class="color" style="background:#d6537a">
+      <img src="https://cdn.shopify.com/s/files/1/0571/4136/2871/files/WhatsApp_Image_2026-11-27_at_10.18.39_PM.jpg?v=1795798134" alt="Elite Medical Spa website screenshot">
+      <span class="tag">WordPress</span>
+    </div>
+    <div class="label">
+      <h3>Elite Medical Spa</h3>
+      <p>Medical spa website.</p>
+      <div class="hex"><span>elitemedicalspa.com</span><span>Visit</span></div>
+    </div>
+  </a>
+  <a class="swatch" data-type="WordPress" href="https://sipa.immo/" target="_blank" rel="noopener">
+    <div class="color" style="background:#2f7d4f">
+      <img src="https://cdn.shopify.com/s/files/1/0571/4136/2871/files/WhatsApp_Image_2026-11-27_at_10.19.50_PM.jpg?v=1795798207" alt="SIPA website screenshot">
+      <span class="tag">WordPress</span>
+    </div>
+    <div class="label">
+      <h3>SIPA</h3>
+      <p>WordPress website.</p>
+      <div class="hex"><span>sipa.immo</span><span>Visit</span></div>
+    </div>
+  </a>
+  <a class="swatch" data-type="WordPress" href="https://revivecenter.com/" target="_blank" rel="noopener">
+    <div class="color" style="background:#16a3a3">
+      <img src="https://cdn.shopify.com/s/files/1/0571/4136/2871/files/WhatsApp_Image_2026-11-27_at_10.22.08_PM.jpg?v=1795798345" alt="Revive Center website screenshot">
+      <span class="tag">WordPress</span>
+    </div>
+    <div class="label">
+      <h3>Revive Center</h3>
+      <p>Wellness center website.</p>
+      <div class="hex"><span>revivecenter.com</span><span>Visit</span></div>
+    </div>
+  </a>
+  <a class="swatch" data-type="WordPress" href="https://parkfacialplastics.com/" target="_blank" rel="noopener">
+    <div class="color" style="background:#b5651d">
+      <img src="https://cdn.shopify.com/s/files/1/0571/4136/2871/files/WhatsApp_Image_2026-11-27_at_10.24.08_PM.jpg?v=1795798469" alt="Park Facial Plastics website screenshot">
+      <span class="tag">WordPress</span>
+    </div>
+    <div class="label">
+      <h3>Park Facial Plastics</h3>
+      <p>Facial plastic surgery practice website.</p>
+      <div class="hex"><span>parkfacialplastics.com</span><span>Visit</span></div>
+    </div>
+  </a>
+  <a class="swatch" data-type="WordPress" href="https://factor-y.com/" target="_blank" rel="noopener">
+    <div class="color" style="background:#5b6ee1">
+      <img src="https://cdn.shopify.com/s/files/1/0571/4136/2871/files/WhatsApp_Image_2026-11-27_at_10.25.24_PM.jpg?v=1795798544" alt="Factor Y website screenshot">
+      <span class="tag">WordPress</span>
+    </div>
+    <div class="label">
+      <h3>Factor Y</h3>
+      <p>WordPress website.</p>
+      <div class="hex"><span>factor-y.com</span><span>Visit</span></div>
+    </div>
+  </a>
+  <a class="swatch" data-type="WordPress" href="https://bloomwellcentres.ca/" target="_blank" rel="noopener">
+    <div class="color" style="background:#6aa84f">
+      <img src="https://cdn.shopify.com/s/files/1/0571/4136/2871/files/WhatsApp_Image_2026-11-27_at_10.26.33_PM.jpg?v=1795798610" alt="Bloomwell Centres website screenshot">
+      <span class="tag">WordPress</span>
+    </div>
+    <div class="label">
+      <h3>Bloomwell Centres</h3>
+      <p>Health centre website.</p>
+      <div class="hex"><span>bloomwellcentres.ca</span><span>Visit</span></div>
+    </div>
+  </a>
+  <a class="swatch" data-type="WordPress" href="https://westhillssmiles.com/" target="_blank" rel="noopener">
+    <div class="color" style="background:#f2b134">
+      <img src="https://cdn.shopify.com/s/files/1/0571/4136/2871/files/WhatsApp_Image_2026-11-27_at_10.27.56_PM.jpg?v=1795798700" alt="West Hills Smiles website screenshot">
+      <span class="tag">WordPress</span>
+    </div>
+    <div class="label">
+      <h3>West Hills Smiles</h3>
+      <p>Dental practice website.</p>
+      <div class="hex"><span>westhillssmiles.com</span><span>Visit</span></div>
+    </div>
+  </a>
+  <a class="swatch" data-type="WordPress" href="https://drdanib.com/" target="_blank" rel="noopener">
+    <div class="color" style="background:#c0504d">
+      <img src="https://cdn.shopify.com/s/files/1/0571/4136/2871/files/WhatsApp_Image_2026-11-27_at_10.29.09_PM.jpg?v=1795798771" alt="Dr. Dani B website screenshot">
+      <span class="tag">WordPress</span>
+    </div>
+    <div class="label">
+      <h3>Dr. Dani B</h3>
+      <p>Practice website.</p>
+      <div class="hex"><span>drdanib.com</span><span>Visit</span></div>
+    </div>
+  </a>
+  <a class="swatch" data-type="Webflow" href="https://www.navjitbuttar.com/" target="_blank" rel="noopener">
+    <div class="color" style="background:#0ca678">
+      <img src="https://cdn.shopify.com/s/files/1/0571/4136/2871/files/WhatsApp_Image_2026-11-27_at_10.31.38_PM.jpg?v=1795798912" alt="Navjit Buttar website screenshot">
+      <span class="tag">Webflow</span>
+    </div>
+    <div class="label">
+      <h3>Navjit Buttar</h3>
+      <p>Webflow website.</p>
+      <div class="hex"><span>navjitbuttar.com</span><span>Visit</span></div>
+    </div>
+  </a>
+  <a class="swatch" data-type="Webflow" href="https://www.bainsskipbins.com/" target="_blank" rel="noopener">
+    <div class="color" style="background:#e67700">
+      <img src="https://cdn.shopify.com/s/files/1/0571/4136/2871/files/WhatsApp_Image_2026-11-27_at_10.33.19_PM.jpg?v=1795799031" alt="Bains Skip Bins website screenshot">
+      <span class="tag">Webflow</span>
+    </div>
+    <div class="label">
+      <h3>Bains Skip Bins</h3>
+      <p>Webflow website.</p>
+      <div class="hex"><span>bainsskipbins.com</span><span>Visit</span></div>
+    </div>
+  </a>
+  </div>
+</main>
+
+<section class="about" id="about">
+  <div class="wrap">
+    <div>
+      <h2>From a first draft to a site people actually use.</h2>
+      <p style="margin-top:16px">I build and maintain websites on WordPress, Shopify and Webflow. My work includes websites for dental and medical practices, plus online stores for product brands. Email me if you need a new site or help improving one you already have.</p>
+    </div>
+    <ul class="skills">
+      <li>WordPress</li><li>Shopify</li><li>Webflow</li><li>Liquid</li><li>Custom themes</li><li>Responsive design</li><li>HTML, CSS, JavaScript</li>
+    </ul>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">© 2026 Harpreet Kaur. <a href="mailto:harpreetkaurdhanjal91@gmail.com">harpreetkaurdhanjal91@gmail.com</a></div>
+</footer>
+
+<script>
+/* Filter buttons: show only the projects of the chosen type */
+var chips = document.querySelectorAll(".chip"), cards = document.querySelectorAll(".swatch");
+chips.forEach(function(btn){
+  btn.addEventListener("click", function(){
+    chips.forEach(function(c){ c.setAttribute("aria-pressed", c === btn); });
+    cards.forEach(function(el){
+      el.classList.toggle("hidden", btn.dataset.f !== "all" && el.dataset.type !== btn.dataset.f);
+    });
+  });
+});
+</script>
+</body>
+</html>
